@@ -79,3 +79,19 @@ body{height:calc(100dvh - 68px);overflow-y:auto;scroll-behavior:smooth;scroll-pa
   .product-grid { grid-template-columns: 1fr; gap: 28px; }
   .product > img { height: 220px; }
 }
+
+/* Fotos inteiras, sem corte */
+.product > img { height: auto; aspect-ratio: 1 / 1; }
+.terrain img, .terrain-0 img, .terrain-1 img, .terrain-8 img, .hero-figure img { height: auto; aspect-ratio: 3 / 2; }
+@media (max-width: 640px) { .product > img { height: auto; } }
+
+/* Animação suave, sem zoom e sem movimento lateral */
+@keyframes surgir { from { opacity: 0; translate: 0 20px; } }
+.product:hover img, .terrain:hover img { scale: 1; }
+@media (prefers-reduced-motion: no-preference) {
+  .hero-figure { animation: surgir .8s .15s ease-out both; }
+  .hero-figure img { animation: none; }
+  @supports (animation-timeline: view()) {
+    .terrain { animation: surgir linear both; animation-timeline: view(); animation-range: entry 0% entry 60%; }
+  }
+}
