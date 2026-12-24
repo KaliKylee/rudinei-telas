@@ -17,32 +17,32 @@ const g7 = { url: '/imagens/terreno-7.jpg' };
 const g8 = { url: '/imagens/terreno-8.jpg' };
 export const filters = ['Todos','Casa e terreno','Campo e animais','Segurança'];
 export const products = [
- {name:'Tela soldada quadriculada',description:'Malha de fios soldados, com desenho quadrado e fechamento uniforme.',uses:['Quintais','Terrenos','Chácaras'],categories:['Casa e terreno','Campo e animais'],image:t0.url},
- {name:'Alambrado losangular',description:'A tradicional malha em losangos para cercar áreas de diferentes tamanhos.',uses:['Quadras','Divisas','Sítios'],categories:['Casa e terreno','Campo e animais'],image:t1.url},
- {name:'Gradil',description:'Painéis rígidos para um cercamento alinhado e um acabamento definido.',uses:['Casas','Piscinas','Áreas de lazer'],categories:['Casa e terreno','Segurança'],image:t2.url},
- {name:'Tela hexagonal para galinheiro',description:'Malha hexagonal para fechar espaços de criação e pequenos cercados.',uses:['Galinheiros','Cercados','Criação de aves'],categories:['Campo e animais'],image:t3.url},
- {name:'Tela viveiro e pinteiro',description:'Malha fina para o fechamento de viveiros e espaços para aves pequenas.',uses:['Viveiros','Pinteiros','Coberturas'],categories:['Campo e animais'],image:t4.url},
- {name:'Tela ondulada e portões',description:'Fios ondulados entrelaçados para fechamentos e portões sob medida.',uses:['Portões','Divisórias','Fechamentos'],categories:['Casa e terreno','Segurança'],image:t5.url},
- {name:'Arame farpado',description:'Cercamento com fios e farpas para delimitar áreas no campo.',uses:['Pastagens','Fazendas','Divisas rurais'],categories:['Campo e animais','Segurança'],image:t6.url},
- {name:'Concertina',description:'Espirais de arame com lâminas para complementar o fechamento de muros.',uses:['Muros','Perímetros','Áreas de segurança'],categories:['Segurança'],image:t7.url},
+ {name:'Tela soldada quadriculada',description:'Quadrados regulares e boa rigidez, com aparência discreta.',uses:['Quintais','Terrenos','Chácaras'],categories:['Casa e terreno','Campo e animais'],image:t0.url},
+ {name:'Alambrado losangular',description:'Arame trançado e flexível, muito usado em divisas compridas.',uses:['Quadras','Divisas','Sítios'],categories:['Casa e terreno','Campo e animais'],image:t1.url},
+ {name:'Gradil',description:'Módulos firmes com dobras, indicados onde a aparência conta.',uses:['Casas','Piscinas','Áreas de lazer'],categories:['Casa e terreno','Segurança'],image:t2.url},
+ {name:'Tela hexagonal para galinheiro',description:'Leve e fácil de moldar, para manter as aves no lugar.',uses:['Galinheiros','Cercados','Criação de aves'],categories:['Campo e animais'],image:t3.url},
+ {name:'Tela viveiro e pinteiro',description:'Aberturas pequenas, que seguram filhotes e pássaros.',uses:['Viveiros','Pinteiros','Coberturas'],categories:['Campo e animais'],image:t4.url},
+ {name:'Tela ondulada e portões',description:'Trama encorpada para portões e divisões internas.',uses:['Portões','Divisórias','Fechamentos'],categories:['Casa e terreno','Segurança'],image:t5.url},
+ {name:'Arame farpado',description:'Solução simples para marcar pastos e conter o gado.',uses:['Pastagens','Fazendas','Divisas rurais'],categories:['Campo e animais','Segurança'],image:t6.url},
+ {name:'Concertina',description:'Reforço cortante no alto de muros contra invasões.',uses:['Muros','Perímetros','Áreas de segurança'],categories:['Segurança'],image:t7.url},
 ];
 export function filterProducts(filter:string) { return filter === 'Todos' ? products : products.filter(p => p.categories.includes(filter)); }
 export const terrains = [
- {name:'Plano e quintal',image:g0.url}, {name:'Inclinado e morro',image:g1.url}, {name:'Fechamento alto e cobertura',image:g2.url}, {name:'Chácara e sítio',image:g3.url}, {name:'Quadra esportiva',image:g4.url}, {name:'Piscina e lazer',image:g5.url}, {name:'Galinheiro e viveiro',image:g6.url}, {name:'Fazenda e pastagem',image:g7.url}, {name:'Divisa e lote vazio',image:g8.url},
+ {name:'Quintais',image:g0.url}, {name:'Encostas',image:g1.url}, {name:'Áreas cobertas com tela',image:g2.url}, {name:'Propriedades rurais',image:g3.url}, {name:'Campos e quadras',image:g4.url}, {name:'Entorno de piscinas',image:g5.url}, {name:'Criação de aves',image:g6.url}, {name:'Pastos',image:g7.url}, {name:'Lotes sem construção',image:g8.url},
 ];
 export const steps = [
- ['Medição e orçamento','Entender a metragem, a altura e o que o terreno precisa.'],
- ['Marcação','Definir o traçado da cerca e a posição dos postes e do portão.'],
- ['Postes firmes e alinhados','Preparar a base do cercamento, seguindo o terreno.'],
- ['Tela esticada e fixada','Instalar a tela com fixação e tensionamento.'],
- ['Portão e acabamento','Finalizar os acessos e o fechamento.'],
+ ['Conversa','Ouvimos a necessidade e levantamos as medidas.'],
+ ['Traçado','Demarcamos por onde a cerca vai passar.'],
+ ['Sustentação','Fixamos os mourões no prumo.'],
+ ['Montagem','Prendemos e tensionamos a malha.'],
+ ['Revisão','Ajustamos as entradas e conferimos o conjunto.'],
 ];
-export const services = ['Instalação completa','Troca de tela velha','Reparo e reesticamento','Portões sob medida','Concertina sobre muro','Cerca de arame farpado'];
+export const services = ['Montagem do zero','Substituição de malha gasta','Retensionamento e consertos','Fabricação de portões','Reforço no topo do muro','Fios para pasto'];
 export const faqs = [
- ['Vocês vendem só o material?','Sim. Você pode contratar material + instalação, só o material ou só a mão de obra, conforme precisar.'],
- ['Vocês fazem reparo em cercas existentes?','Sim. A mão de obra inclui troca de tela velha, reparo e reesticamento, além da instalação completa.'],
- ['O que preciso informar para pedir orçamento?','Informe quantos metros precisa cercar, a altura e como é o terreno. Cidade e bairro também ajudam. Uma foto do terreno pode ser enviada na conversa pelo WhatsApp.'],
- ['Como é definido o preço?','O preço depende do tipo de material, da malha, da altura e da metragem. Todos os produtos têm preço sob consulta.'],
- ['Vocês cercam terrenos inclinados?','Sim. A página apresenta cercamento para terrenos planos, quintais, terrenos inclinados e morros, entre outras aplicações. Informe essas características no pedido.'],
- ['Posso incluir um portão no orçamento?','Sim. Informe no formulário se precisa de portão e acrescente as medidas ou outras informações nas observações. Há portões sob medida.'],
+ ['Posso comprar e instalar por conta própria?','Pode. Basta marcar “Apenas materiais” na cotação.'],
+ ['Minha cerca está frouxa ou rasgada. Tem jeito?','Fazemos consertos, retensionamento e substituição da malha. Uma foto ajuda a avaliar.'],
+ ['Não sei medir. E agora?','Envie a cotação sem as medidas e combine os detalhes na conversa.'],
+ ['Por que não há preços no site?','O valor muda conforme o modelo, o tamanho, a altura e o local.'],
+ ['O terreno é em subida. Atrapalha?','Indique isso no formulário para que a montagem seja planejada.'],
+ ['Dá para incluir entrada para carro ou pedestre?','Sim. Descreva o portão desejado no campo de observações.'],
 ];
