@@ -67,3 +67,15 @@ body{height:calc(100dvh - 68px);overflow-y:auto;scroll-behavior:smooth;scroll-pa
     .site-header::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 3px; background: #e9a800; transform-origin: left; animation: progresso linear both; animation-timeline: scroll(); }
   }
 }
+
+/* Cartões: foto, nome e botão dentro da mesma caixa */
+.product { display: flex; flex-direction: column; background: var(--card); border: 1px solid var(--border); border-radius: 6px; overflow: hidden; }
+.product > img { border-radius: 0; }
+.product-body { flex: 1; min-height: 0; padding: 16px; }
+.product h3, .product-desc { min-height: 0; }
+.product-cta { margin-top: auto; width: 100%; padding: 13px 12px; border-radius: 4px; background: var(--primary); color: var(--primary-foreground); font-size: 15px; font-weight: 650; }
+.product-desc { margin-bottom: 16px; }
+@media (max-width: 640px) {
+  .product-grid { grid-template-columns: 1fr; gap: 28px; }
+  .product > img { height: 220px; }
+}
